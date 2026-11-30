@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="피클 비서실" />
+  <title>Jonghyun Office · 피클 비서실</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      background: #f5f2eb;
+      color: #2b2723;
+      padding: 16px;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 18px;
+    }
+    .brand-dot {
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      background: #f7a8b8;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+    }
+    .live-badge {
+      background: #ffffff;
+      border: 1px solid #e7e1d6;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #4f4a43;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #3bb273;
+    }
+    .hero {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      margin-bottom: 12px;
+      box-shadow: 0 6px 20px rgba(43, 39, 35, 0.08);
+    }
+    .hero img {
+      width: 100%;
+      display: block;
+      height: 185px;
+      object-fit: cover;
+    }
+    .speech {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(255, 255, 255, 0.94);
+      padding: 9px 13px;
+      border-radius: 14px;
+      font-size: 13px;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      max-width: 78%;
+    }
+    .speech small {
+      display: block;
+      font-size: 11px;
+      color: #8a7f74;
+      margin-bottom: 2px;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .stat {
+      background: #fffdf9;
+      border: 1px solid #ebe5da;
+      border-radius: 14px;
+      padding: 10px 6px;
+      text-align: center;
+    }
+    .stat strong {
+      display: block;
+      font-size: 16px;
+      font-weight: 800;
+      color: #2b2723;
+      margin-bottom: 2px;
+    }
+    .stat span {
+      font-size: 11px;
+      color: #7c7368;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .card {
+      background: #fffdf9;
+      border: 1px solid #ebe5da;
+      border-radius: 18px;
+      padding: 14px;
+      box-shadow: 0 2px 10px rgba(43, 39, 35, 0.04);
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 13px;
+      font-weight: 800;
+    }
+    .pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #fce8ee;
+      color: #b84a6a;
+    }
+    .pill.green { background: #e6f5ec; color: #2b7a4b; }
+    .pill.blue { background: #e8f1fc; color: #2f65a8; }
+    .pill.amber { background: #fdf3dc; color: #9c6a15; }
+    .card p {
+      font-size: 12px;
+      line-height: 1.5;
+      color: #5a534a;
+    }
+    .wide {
+      grid-column: span 2;
+    }
+    .footer {
+      text-align: center;
+      font-size: 11px;
+      color: #9b9184;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">
+      <span class="brand-dot">🩷</span>
+      <span>Jonghyun Office</span>
+    </div>
+    <div class="live-badge">
+      <span class="live-dot"></span>
+      <span>LIVE · 11.30</span>
+    </div>
+  </div>
+
+  <div class="hero">
+    <img src="banner.png" alt="피클 비서실" />
+    <div class="speech">
+      <small>🩷 피클</small>
+      오늘 입실 4곳, 청소 2곳 챙겼어요!
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><strong>6곳</strong><span>운영 숙소</span></div>
+    <div class="stat"><strong>4건</strong><span>오늘 입실</span></div>
+    <div class="stat"><strong>2건</strong><span>오늘 청소</span></div>
+    <div class="stat"><strong>D+308</strong><span>영주권</span></div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="card-head"><span>🏠 오늘 숙소</span><span class="pill">11/30</span></div>
+      <p><b>퇴실</b> 302 · 6층<br><b>입실</b> 302(2) · 6층(4)<br>503(2) · 5층(5)</p>
+    </div>
+    <div class="card">
+      <div class="card-head"><span>🧹 내일 청소</span><span class="pill green">12/1</span></div>
+      <p><b>中川 101</b> (인 없음 · 2명)<br>그 외 5곳 잔류</p>
+    </div>
+    <div class="card">
+      <div class="card-head"><span>🌸 영주권</span><span class="pill blue">대기</span></div>
+      <p><b>308일 차</b> (10개월 4일)<br>구 기준 · 1만 엔 적용</p>
+    </div>
+    <div class="card">
+      <div class="card-head"><span>🐰 라인 마켓</span><span class="pill amber">심사</span></div>
+      <p>한일 24종 <b>審査中</b><br>이모지 32종 <b>審査待ち</b></p>
+    </div>
+    <div class="card wide">
+      <div class="card-head"><span>📅 다가오는 일정 & 날씨</span><span class="pill green">오사카 4~15℃ 맑음</span></div>
+      <p><b>12/5(토) 14:00</b> 혼다 피트 차검 사전 무료 견적 (오토백스 나니와점)<br><b>12/13(일) 11:00</b> 혼다 피트 본 차검</p>
+    </div>
+  </div>
+
+  <div class="footer">개인정보 보호를 위해 게스트 실명·주소는 표시하지 않습니다</div>
+</body>
+</html>
